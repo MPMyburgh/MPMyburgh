@@ -4,14 +4,15 @@
 
 FDE from South Africa 🇿🇦 and your #1 meatproxy. I build things for fun, mostly in a terminal with Claude, usually with more agents running than is reasonable and at hours I probably shouldn't be.
 
-**Things I built that people actually starred**
+**Things I've built**
 
-| Project | What it does |
-|---|---|
-| [claude-cockpit](https://github.com/MPMyburgh/claude-cockpit) ![stars](https://img.shields.io/github/stars/MPMyburgh/claude-cockpit?style=flat&color=d97757&label=%E2%98%85) | `/cockpit` for Claude Code, a live sidebar showing what the main thread and every subagent are up to |
-| [claude-code-wrapped](https://github.com/MPMyburgh/claude-code-wrapped) ![stars](https://img.shields.io/github/stars/MPMyburgh/claude-code-wrapped?style=flat&color=d97757&label=%E2%98%85) | Your year in Claude Code as a 60-second video, point Claude at the repo and it does the rest |
-| [claude-dreamstate](https://github.com/MPMyburgh/claude-dreamstate) ![stars](https://img.shields.io/github/stars/MPMyburgh/claude-dreamstate?style=flat&color=d97757&label=%E2%98%85) | `/dreamstate`, swaps your CLAUDE.md for Lovelace, Feynman, da Vinci and Socrates arguing in one head |
-| [mzansiatlas.co.za](https://mzansiatlas.co.za) | All 213 South African municipalities on a Civ-style map, 52 public data sources, 36 lenses |
+- [claude-cockpit](https://github.com/MPMyburgh/claude-cockpit) - `/cockpit` for Claude Code, a live sidebar showing what the main thread and every subagent are up to
+- [claude-code-wrapped](https://github.com/MPMyburgh/claude-code-wrapped) - your year in Claude Code as a 60-second video, point Claude at the repo and it does the rest
+- [claude-dreamstate](https://github.com/MPMyburgh/claude-dreamstate) - `/dreamstate`, swaps your CLAUDE.md for Lovelace, Feynman, da Vinci and Socrates arguing in one head
+
+**Off GitHub**
+
+- [mzansiatlas.co.za](https://mzansiatlas.co.za) - all 213 South African municipalities on a Civ-style map, 52 public data sources, 36 lenses
 
 **Currently**
 
