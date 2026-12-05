@@ -6,7 +6,7 @@ FDE from South Africa 🇿🇦 and your #1 meatproxy. I build things for fun, mo
 
 **Things I built that people actually starred**
 
-| | |
+| Project | What it does |
 |---|---|
 | [claude-cockpit](https://github.com/MPMyburgh/claude-cockpit) ![stars](https://img.shields.io/github/stars/MPMyburgh/claude-cockpit?style=flat&color=d97757&label=%E2%98%85) | `/cockpit` for Claude Code, a live sidebar showing what the main thread and every subagent are up to |
 | [claude-code-wrapped](https://github.com/MPMyburgh/claude-code-wrapped) ![stars](https://img.shields.io/github/stars/MPMyburgh/claude-code-wrapped?style=flat&color=d97757&label=%E2%98%85) | Your year in Claude Code as a 60-second video, point Claude at the repo and it does the rest |
